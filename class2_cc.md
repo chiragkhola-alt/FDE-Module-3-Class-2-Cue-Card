@@ -1,4 +1,3 @@
-# Module 3 Class 2 Script: Hello FastAPI
 
 ---
 title: Agenda of the Lecture
@@ -1345,7 +1344,7 @@ card_type: cue_card
 
 ---
 title: Part 6 What goes out response models and status codes
-description: Filtering output with response_model, separate input and output models, status codes 201 and 204, and DELETE idempotency
+description: Filtering output with response model, separate input and output models, status codes 201 and 204, and DELETE idempotency
 duration: 720
 card_type: cue_card
 ---
