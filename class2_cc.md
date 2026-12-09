@@ -6,7 +6,7 @@ duration: 120
 card_type: cue_card
 ---
 
-### <span style="background-color: red;">Agenda ( for instructor only) </span>
+### <span style="background-color: red;">Agenda </span>
 
 ### Class at a glance
 
